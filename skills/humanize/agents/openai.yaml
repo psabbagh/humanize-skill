@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize"
+  short_description: "Make AI-written text read like a person wrote it"
+  default_prompt: "Use $humanize to make this draft read like I wrote it, without changing what it says."

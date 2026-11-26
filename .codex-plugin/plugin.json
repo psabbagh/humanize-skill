@@ -1,0 +1,40 @@
+{
+  "name": "humanize",
+  "version": "1.0.0",
+  "description": "Make AI-written text read like a person wrote it, without changing what it says. Finds the habits that give machine writing away, built on Wikipedia's Signs of AI writing guide, rewrites them, and checks that every number, date, name, link and quotation survived. Free, local, no API keys.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/humanize-skill",
+  "repository": "https://github.com/psabbagh/humanize-skill",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "ai-writing",
+    "email",
+    "blog",
+    "docs"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Humanize",
+    "shortDescription": "Make AI-written text read like a person wrote it",
+    "longDescription": "Give it a draft, an email, a blog post, an article or a README. A script finds the habits that give machine writing away and ranks each one strong or weak, leaves code, links and quotations alone, and checks that the rewrite kept every fact. It can learn how you write from your own samples. Free, local, no API keys.",
+    "developerName": "psabbagh",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/psabbagh/humanize-skill",
+    "defaultPrompt": [
+      "Humanize this draft without changing what it says: <paste>",
+      "Make README.md sound less like AI. Keep the code exactly as it is.",
+      "Learn how I write from these five emails, then fix this one."
+    ]
+  }
+}

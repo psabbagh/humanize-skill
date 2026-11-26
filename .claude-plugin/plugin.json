@@ -1,0 +1,21 @@
+{
+  "name": "humanize",
+  "version": "1.0.0",
+  "description": "Make AI-written text read like a person wrote it, without changing what it says. Finds the habits that give machine writing away, built on Wikipedia's Signs of AI writing guide, rewrites them, and checks that every number, date, name, link and quotation survived. Free, local, no API keys.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/humanize-skill",
+  "repository": "https://github.com/psabbagh/humanize-skill",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "ai-writing",
+    "email",
+    "blog",
+    "docs"
+  ]
+}
