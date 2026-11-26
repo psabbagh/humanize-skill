@@ -129,7 +129,7 @@ Each section of [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Si
 
 | Wikipedia section | Here |
 |---|---|
-| Caveats: detection tools, your own detection ability | The reason every report says it is not a detector, and why weak tells need company |
+| Caveats: detection tools, your own detection ability | The reason the skill never claims to be a detector or to beat one, and why weak tells need company |
 | Undue emphasis on significance, legacy and broader trends; claims a topic shaped discussions | `significance`, `ing-tail` |
 | Undue emphasis on notability, attribution and media coverage; identification by sources; online presence | `notability` |
 | Superficial analyses | `ing-tail`, `ai-word` ("valuable insights", "resonate with") |

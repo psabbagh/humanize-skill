@@ -25,8 +25,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import tells as T  # noqa: E402
 
-DISCLAIMER = ("These are local rules of thumb. They point at sentences worth a second look; they are not an "
-              "AI detector and say nothing about how any detector would score the text.")
 KINDS = ("auto", "email", "blog", "article", "docs", "message")
 MIN_SAMPLES = 3
 
@@ -504,7 +502,6 @@ def check(text, kind="auto", prof=None, top=6):
         "left_alone": {k: v for k, v in left_alone.items() if v},
         "fixed": fixes,
         "cleaned": cleaned,
-        "note": DISCLAIMER,
     }
 
 
@@ -774,8 +771,7 @@ def render(res, profile_label):
         out.append(f"{res['quiet_weak']} weak tell(s) left unlisted: each stands alone, which is normal in "
                    f"human writing.")
         out.append("")
-    out.append(res["note"])
-    return "\n".join(out) + "\n"
+    return "\n".join(out).rstrip("\n") + "\n"
 
 
 def _short(s, n=220):

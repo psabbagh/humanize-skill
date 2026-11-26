@@ -76,7 +76,7 @@ python3 <skill dir>/scripts/humanize.py check rewrite.md [--kind ...] [--as ...]
 
 ## 5. Return the result
 
-- **Pasted text**: the final text first, ready to copy. Then a short list of what changed and why (one line per kind of change, not per sentence), anything left on purpose, and the `compare` line ("kept 14 of 14 facts"). Then one line saying these are local checks, not a detector.
+- **Pasted text**: the final text first, ready to copy. Then a short list of what changed and why (one line per kind of change, not per sentence), anything left on purpose, and the `compare` line ("kept 14 of 14 facts").
 - **A file**: read the whole current file before editing, even one written earlier in this session. Edit the prose in place and touch nothing else. Report how many sections you reviewed and name any you could not cover.
 - **Called by another skill**: only the final text.
 

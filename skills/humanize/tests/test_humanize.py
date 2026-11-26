@@ -363,7 +363,9 @@ class CommandLine(unittest.TestCase):
             self.assertEqual(r.returncode, 2)
             data = json.loads(r.stdout)
             self.assertTrue(data["rewrite"])
-            self.assertIn("not an AI detector", (Path(d) / "r.md").read_text())
+            report = (Path(d) / "r.md").read_text()
+            self.assertIn("## Rewrite these", report)
+            self.assertNotIn("detector", report)  # no closing disclaimer since 2026-11-26
             self.assertNotIn("​", (Path(d) / "o.md").read_text())
 
     def test_stdin(self):

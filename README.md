@@ -100,7 +100,8 @@ computer in `~/.config/humanize`.
 |---|---|
 | Claude Code | Tested: a blog post, a personal post and a README, all facts kept, code untouched |
 | Codex | Tested: the whole flow, all facts kept |
-| Claude apps, ChatGPT | Not tested yet |
+| ChatGPT | Works if you upload the skill folder as a ZIP under Skills and use Work mode; not in normal chats |
+| Claude apps | Not tested yet |
 
 ## What it needs
 
